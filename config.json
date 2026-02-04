@@ -1,0 +1,34 @@
+{
+  "camera_index": 1,
+
+  "index": {
+    "audio": "samples/G.wav",
+    "name": "G",
+    "mode": "hold",
+    "priority": 1
+  },
+  "middle": {
+    "audio": "samples/F.wav",
+    "name": "F",
+    "mode": "hold",
+    "priority": 2
+  },
+  "ring": {
+    "audio": "samples/Am.wav",
+    "name": "Am",
+    "mode": "hold",
+    "priority": 3
+  },
+  "pinky": {
+    "audio": "samples/kick.wav",
+    "name": "Kick",
+    "mode": "oneshot",
+    "priority": 4
+  },
+  "thumb": {
+    "audio": "samples/snap.wav",
+    "name": "Snap",
+    "mode": "oneshot",
+    "priority": 5
+  }
+}
